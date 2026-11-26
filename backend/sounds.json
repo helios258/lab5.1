@@ -1,0 +1,134 @@
+[
+  {
+    "id": "040210ec-0c50-44ac-b5e5-a2938531dec0",
+    "title": "Apple Pay",
+    "category": "reactions",
+    "audio_url": "http://localhost:3000/audio/applepay.mp3",
+    "hotkey": "Digit2",
+    "color": "info",
+    "play_count": 13,
+    "is_favorite": false,
+    "created_at": "2026-11-21T07:06:07.211Z"
+  },
+  {
+    "id": "e0f12ad6-25d9-4148-a24e-7223791b309b",
+    "title": "Hasta La Vista",
+    "category": "cinema",
+    "audio_url": "http://localhost:3000/audio/astalavista.mp3",
+    "hotkey": "Digit3",
+    "color": "error",
+    "play_count": 10,
+    "is_favorite": false,
+    "created_at": "2026-11-22T07:06:07.211Z"
+  },
+  {
+    "id": "e4d429ab-d4a9-48a7-b0b6-c2067330f779",
+    "title": "Baby Laughing",
+    "category": "memes",
+    "audio_url": "http://localhost:3000/audio/baby-laughing-meme.mp3",
+    "hotkey": "Digit4",
+    "color": "secondary",
+    "play_count": 18,
+    "is_favorite": false,
+    "created_at": "2026-11-23T07:06:07.211Z"
+  },
+  {
+    "id": "2a780b48-e7cb-44b6-87bf-0a7832ec404e",
+    "title": "Game Won",
+    "category": "games",
+    "audio_url": "http://localhost:3000/audio/game-won.mp3",
+    "hotkey": "KeyQ",
+    "color": "accent",
+    "play_count": 10,
+    "is_favorite": false,
+    "created_at": "2026-11-24T07:06:07.211Z"
+  },
+  {
+    "id": "1dcd11dc-9428-421a-ba7c-8bfc2b5dea6e",
+    "title": "Joker Laugh",
+    "category": "cinema",
+    "audio_url": "http://localhost:3000/audio/joker-smeh-1.mp3",
+    "hotkey": "KeyW",
+    "color": "primary",
+    "play_count": 12,
+    "is_favorite": false,
+    "created_at": "2026-11-24T07:06:07.211Z"
+  },
+  {
+    "id": "61695a24-3b33-4b9f-854b-d5cef9a6535f",
+    "title": "Хто пчелок уважает",
+    "category": "memes",
+    "audio_url": "http://localhost:3000/audio/kto-pchelok-uvazhaet.mp3",
+    "hotkey": "KeyE",
+    "color": "warning",
+    "play_count": 17,
+    "is_favorite": false,
+    "created_at": "2026-11-25T07:06:07.211Z"
+  },
+  {
+    "id": "bd90f919-0d9c-4c9b-9117-42450dda6c5c",
+    "title": "M-E-O-W",
+    "category": "anime",
+    "audio_url": "http://localhost:3000/audio/m-e-o-w.mp3",
+    "hotkey": "KeyR",
+    "color": "info",
+    "play_count": 10,
+    "is_favorite": false,
+    "created_at": "2026-11-25T19:06:07.211Z"
+  },
+  {
+    "id": "2f5e6d77-add9-4c35-a061-42539246b020",
+    "title": "А вот так мне нравится",
+    "category": "reactions",
+    "audio_url": "http://localhost:3000/audio/ooo-a-vot-tak-mne-nravitsja.mp3",
+    "hotkey": "KeyA",
+    "color": "secondary",
+    "play_count": 14,
+    "is_favorite": false,
+    "created_at": "2026-11-25T23:06:07.211Z"
+  },
+  {
+    "id": "ee6b8c93-b8ce-431d-89fa-032055b1abc3",
+    "title": "Sunstrike Dota 2",
+    "category": "games",
+    "audio_url": "http://localhost:3000/audio/sunstrike-dota2.mp3",
+    "hotkey": "KeyS",
+    "color": "error",
+    "play_count": 12,
+    "is_favorite": false,
+    "created_at": "2026-11-26T03:06:07.211Z"
+  },
+  {
+    "id": "4a1c75c9-9b0c-4e6b-b9ff-a4a13d81e94f",
+    "title": "Tiki Tiki Boosted",
+    "category": "anime",
+    "audio_url": "http://localhost:3000/audio/tiki-tiki-boosted.mp3",
+    "hotkey": "KeyD",
+    "color": "accent",
+    "play_count": 10,
+    "is_favorite": false,
+    "created_at": "2026-11-26T05:06:07.211Z"
+  },
+  {
+    "id": "10f7fde0-d15b-4dbf-bf8d-817d4c44abee",
+    "title": "Vine Boom",
+    "category": "memes",
+    "audio_url": "http://localhost:3000/audio/vine-boom.mp3",
+    "hotkey": "KeyF",
+    "color": "primary",
+    "play_count": 22,
+    "is_favorite": false,
+    "created_at": "2026-11-26T06:06:07.211Z"
+  },
+  {
+    "id": "6c978d45-e792-4f47-9ab3-8f360ce403b6",
+    "title": "окак",
+    "category": "memes",
+    "audio_url": "https://www.myinstants.com/media/sounds/okak-mem.mp3",
+    "hotkey": null,
+    "color": "primary",
+    "play_count": 3,
+    "is_favorite": false,
+    "created_at": "2026-11-26T07:09:08.332Z"
+  }
+]
